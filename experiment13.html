@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Function and Scope</title>
+</head>
+
+<body>
+
+    <h3>Function with var, let, and const</h3>
+
+    <script>
+        var a = 10;      // Global scope
+        let b = 20;      // Global scope
+        const c = 30;    // Global scope
+
+        function display() {
+            var x = 5;   // Function scope
+            let y = 10;  // Block scope
+            const z = 15;// Block scope
+
+            document.write("Inside Function:<br>");
+            document.write("x = " + x + "<br>");
+            document.write("y = " + y + "<br>");
+            document.write("z = " + z + "<br><br>");
+        }
+
+        display();
+
+        document.write("Outside Function:<br>");
+        document.write("a = " + a + "<br>");
+        document.write("b = " + b + "<br>");
+        document.write("c = " + c + "<br>");
+    </script>
+
+</body>
+
+</html>

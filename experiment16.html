@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Show and Hide Element</title>
+
+    <style>
+        .hide {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Show / Hide Example</h2>
+
+    <p id="text">This text will be shown or hidden.</p>
+
+    <button onclick="toggleText()">Show / Hide</button>
+
+    <script>
+        function toggleText() {
+            document.getElementById("text").classList.toggle("hide");
+        }
+    </script>
+
+</body>
+
+</html>

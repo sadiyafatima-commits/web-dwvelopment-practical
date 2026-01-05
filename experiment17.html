@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Event Listener Example</title>
+</head>
+
+<body>
+
+    <h2>Event Listener Demo</h2>
+
+    <button id="btn">Click Me</button>
+    <button onclick="removeEvent()">Remove Event</button>
+
+    <script>
+        function showMessage() {
+            alert("Button Clicked!");
+        }
+
+        // Add event listener
+        document.getElementById("btn").addEventListener("click", showMessage);
+
+        // Remove event listener
+        function removeEvent() {
+            document.getElementById("btn").removeEventListener("click", showMessage);
+            alert("Event Removed");
+        }
+    </script>
+
+</body>
+
+</html>
